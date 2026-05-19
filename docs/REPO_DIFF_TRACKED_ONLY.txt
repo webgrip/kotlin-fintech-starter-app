@@ -1,0 +1,102 @@
+1) Total tracked count in each repo
+Current (kotlin-demo): 0
+Baseline (kotlin-fintech-starter-app): 88
+
+2) Files only in current
+
+3) Files only in baseline
+build.gradle.kts
+composeApp/build.gradle.kts
+composeApp/src/androidMain/AndroidManifest.xml
+composeApp/src/androidMain/kotlin/com/ryangr0/fintechstarter/client/MainActivity.kt
+composeApp/src/androidMain/kotlin/com/ryangr0/fintechstarter/client/platform/AndroidPlatform.kt
+composeApp/src/androidMain/res/values/strings.xml
+composeApp/src/androidMain/res/values/themes.xml
+composeApp/src/commonMain/composeResources/drawable/compose-multiplatform.xml
+composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/api/Models.kt
+composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/api/PaymentsApiClient.kt
+composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/platform/PlatformDefaults.kt
+composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/ui/App.kt
+composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/ui/ClientAppViewModel.kt
+composeApp/src/commonTest/kotlin/com/ryangr0/fintechstarter/client/api/PaymentsApiClientTest.kt
+composeApp/src/desktopMain/kotlin/com/ryangr0/fintechstarter/client/Main.kt
+composeApp/src/desktopMain/kotlin/com/ryangr0/fintechstarter/client/platform/DesktopPlatform.kt
+compose.yaml
+config/detekt/detekt.yml
+deploy/helm/kotlin-fintech-starter/Chart.yaml
+deploy/helm/kotlin-fintech-starter/templates/deployment.yaml
+deploy/helm/kotlin-fintech-starter/templates/_helpers.tpl
+deploy/helm/kotlin-fintech-starter/templates/secret.yaml
+deploy/helm/kotlin-fintech-starter/templates/service.yaml
+deploy/helm/kotlin-fintech-starter/values.yaml
+Dockerfile
+docs/adr/0001-use-kotlin-jvm-and-spring-boot.md
+docs/adr/0002-use-explicit-sql-first.md
+docs/adr/0003-require-idempotency-for-payment-writes.md
+docs/adr/0004-generate-sbom-in-ci.md
+docs/adr/0005-add-kotlin-desktop-client.md
+docs/api/openapi.yaml
+docs/ARCHITECTURE.md
+docs/CLIENT_APP.md
+docs/ECOSYSTEM.md
+docs/ENGINEERING-STANDARDS.md
+docs/ROADMAP.md
+docs/RUNBOOK.md
+docs/SECURITY.md
+.editorconfig
+.github/dependabot.yml
+.github/pull_request_template.md
+.github/workflows/ci.yml
+.github/workflows/container.yml
+.gitignore
+gradle/libs.versions.toml
+gradle.properties
+gradlew
+gradlew.bat
+gradle/wrapper/gradle-wrapper.jar
+gradle/wrapper/gradle-wrapper.properties
+local.properties.example
+Makefile
+observability/otel-collector-config.yml
+observability/prometheus/prometheus.yml
+README.md
+renovate.json
+settings.gradle.kts
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/ApiExceptionHandler.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/dto/CreatePaymentRequest.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/dto/ErrorResponse.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/dto/PaymentResponse.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/PaymentController.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/outbound/events/LoggingDomainEventPublisher.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/outbound/fraud/FraudScoringClient.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/outbound/persistence/JdbcLedgerRepository.kt
+src/main/kotlin/com/ryangr0/fintechstarter/adapter/outbound/persistence/JdbcPaymentRepository.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/command/AuthorizePaymentCommand.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/port/DomainEventPublisher.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/port/LedgerRepository.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/port/PaymentRepository.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/port/TransactionRunner.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/result/AuthorizePaymentResult.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/service/AuthorizePaymentHandler.kt
+src/main/kotlin/com/ryangr0/fintechstarter/application/service/GetPaymentQuery.kt
+src/main/kotlin/com/ryangr0/fintechstarter/config/ClockConfig.kt
+src/main/kotlin/com/ryangr0/fintechstarter/config/DatabaseMigrationConfig.kt
+src/main/kotlin/com/ryangr0/fintechstarter/config/TransactionConfig.kt
+src/main/kotlin/com/ryangr0/fintechstarter/domain/event/PaymentAuthorized.kt
+src/main/kotlin/com/ryangr0/fintechstarter/domain/model/Ids.kt
+src/main/kotlin/com/ryangr0/fintechstarter/domain/model/LedgerEntry.kt
+src/main/kotlin/com/ryangr0/fintechstarter/domain/model/Money.kt
+src/main/kotlin/com/ryangr0/fintechstarter/domain/model/Payment.kt
+src/main/kotlin/com/ryangr0/fintechstarter/FintechStarterApplication.kt
+src/main/resources/application.yml
+src/main/resources/db/migration/V1__create_payments_and_ledger.sql
+src/test/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/PaymentControllerTest.kt
+src/test/kotlin/com/ryangr0/fintechstarter/application/service/AuthorizePaymentHandlerTest.kt
+src/test/kotlin/com/ryangr0/fintechstarter/domain/model/MoneyTest.kt
+
+4) Files in both with different contents
+
+Summary Counts:
+Only in Current: 0
+Only in Baseline: 88
+Common but Different: 0

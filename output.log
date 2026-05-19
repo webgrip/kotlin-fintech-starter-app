@@ -1,0 +1,935 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.4/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Reusing configuration cache.
+> Task :composeApp:convertXmlValueResourcesForIosSimulatorArm64Main NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForIosMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidUnitTestDebug NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForIosArm64Test NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForIosTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAppleMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAppleTest NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForWebMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidInstrumentedTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidDebug NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidRelease NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForIosArm64Main NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidUnitTestRelease NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidInstrumentedTestDebug NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForNativeMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidUnitTest NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForIosSimulatorArm64Test NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForCommonTest NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForJsMain NO-SOURCE
+> Task :composeApp:generateComposeResClass UP-TO-DATE
+> Task :composeApp:generateExpectResourceCollectorsForCommonMain UP-TO-DATE
+> Task :koverGenerateArtifact UP-TO-DATE
+> Task :composeApp:loadKtlintReporters UP-TO-DATE
+> Task :server:cyclonedxDirectBom UP-TO-DATE
+> Task :shared:detekt NO-SOURCE
+> Task :composeApp:detekt NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForIosSimulatorArm64Main NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForIosTest NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAppleMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForIosSimulatorArm64Test NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidUnitTestDebug NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidInstrumentedTestDebug NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidDebug NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForIosArm64Main NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForAndroidRelease NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForWebMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForJvmMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForJvmDev NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAppleTest NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForNativeMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForIosArm64Test NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForJsMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidUnitTest NO-SOURCE
+> Task :cyclonedxDirectBom UP-TO-DATE
+> Task :composeApp:copyNonXmlValueResourcesForCommonTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidInstrumentedTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidUnitTestRelease NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForJvmTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForJsTest NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForIosMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForJvmMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForCommonMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForJvmDev NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForIosSimulatorArm64Test NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForJsMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForIosArm64Test NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForNativeMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidDebug NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAppleMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidUnitTestDebug NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAppleTest NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidRelease NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForJsTest NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidInstrumentedTestDebug NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForIosTest NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidInstrumentedTest NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForIosSimulatorArm64Main NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidUnitTestRelease NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForWebMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForIosArm64Main NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForIosMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForAndroidUnitTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForJsMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForCommonTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAppleTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidDebug NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForIosArm64Test NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForIosArm64Main NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidRelease NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidUnitTestRelease NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForJvmDev NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidInstrumentedTestDebug NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidUnitTestDebug NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForIosSimulatorArm64Test NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForJvmMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForJvmTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForNativeMain NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForIosTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidInstrumentedTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :composeApp:convertXmlValueResourcesForNativeTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAppleMain NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForNativeTest NO-SOURCE
+> Task :composeApp:runKtlintCheckOverIosSimulatorArm64TestSourceSet NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForWasmJsMain NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForAndroidUnitTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForIosMain NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForIosSimulatorArm64Main NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForCommonTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForWebMain NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAndroidUnitTestDebugSourceSet NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForJsTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForJvmDev NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAndroidReleaseSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAppleMainSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverNativeMainSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAndroidUnitTestReleaseSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverIosArm64TestSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAndroidInstrumentedTestDebugSourceSet NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForWasmJsTest NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAndroidInstrumentedTestSourceSet NO-SOURCE
+> Task :composeApp:convertXmlValueResourcesForWebTest NO-SOURCE
+> Task :composeApp:copyNonXmlValueResourcesForWasmJsMain NO-SOURCE
+> Task :composeApp:runKtlintCheckOverIosTestSourceSet NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForNativeTest NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAppleTestSourceSet NO-SOURCE
+> Task :composeApp:ktlintAndroidInstrumentedTestSourceSetCheck SKIPPED
+> Task :composeApp:convertXmlValueResourcesForWasmJsTest NO-SOURCE
+> Task :composeApp:ktlintNativeMainSourceSetCheck SKIPPED
+> Task :composeApp:ktlintIosArm64TestSourceSetCheck SKIPPED
+> Task :composeApp:ktlintAndroidUnitTestDebugSourceSetCheck SKIPPED
+> Task :composeApp:runKtlintCheckOverAndroidDebugSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverAndroidUnitTestSourceSet NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForJsTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForJvmMain NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForJvmTest NO-SOURCE
+> Task :composeApp:ktlintAndroidUnitTestReleaseSourceSetCheck SKIPPED
+> Task :composeApp:ktlintIosTestSourceSetCheck SKIPPED
+> Task :composeApp:ktlintAndroidInstrumentedTestDebugSourceSetCheck SKIPPED
+> Task :composeApp:ktlintAppleTestSourceSetCheck SKIPPED
+> Task :composeApp:ktlintIosSimulatorArm64TestSourceSetCheck SKIPPED
+> Task :koverXmlReport UP-TO-DATE
+> Task :composeApp:generateResourceAccessorsForNativeTest NO-SOURCE
+> Task :composeApp:ktlintAndroidUnitTestSourceSetCheck SKIPPED
+> Task :composeApp:ktlintAppleMainSourceSetCheck SKIPPED
+> Task :composeApp:copyNonXmlValueResourcesForWebTest NO-SOURCE
+> Task :composeApp:ktlintAndroidDebugSourceSetCheck SKIPPED
+> Task :composeApp:ktlintAndroidReleaseSourceSetCheck SKIPPED
+> Task :composeApp:generateResourceAccessorsForJvmTest NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForWasmJsTest NO-SOURCE
+> Task :composeApp:runKtlintCheckOverNativeTestSourceSet NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForWasmJsMain NO-SOURCE
+> Task :composeApp:runKtlintCheckOverJsTestSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverJvmDevSourceSet NO-SOURCE
+> Task :composeApp:prepareComposeResourcesTaskForCommonMain UP-TO-DATE
+> Task :composeApp:prepareComposeResourcesTaskForWebTest NO-SOURCE
+> Task :composeApp:generateResourceAccessorsForWasmJsTest NO-SOURCE
+> Task :composeApp:ktlintJsTestSourceSetCheck SKIPPED
+> Task :composeApp:ktlintNativeTestSourceSetCheck SKIPPED
+> Task :composeApp:runKtlintCheckOverCommonTestSourceSet UP-TO-DATE
+> Task :composeApp:runKtlintCheckOverKotlinScripts UP-TO-DATE
+> Task :composeApp:generateResourceAccessorsForWasmJsMain NO-SOURCE
+> Task :composeApp:ktlintJvmDevSourceSetCheck SKIPPED
+> Task :composeApp:generateResourceAccessorsForWebTest NO-SOURCE
+> Task :composeApp:runKtlintCheckOverWasmJsTestSourceSet NO-SOURCE
+> Task :composeApp:ktlintWasmJsTestSourceSetCheck SKIPPED
+> Task :composeApp:runKtlintCheckOverWebTestSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverJvmTestSourceSet NO-SOURCE
+> Task :composeApp:ktlintWebTestSourceSetCheck SKIPPED
+> Task :composeApp:ktlintJvmTestSourceSetCheck SKIPPED
+> Task :shared:loadKtlintReporters UP-TO-DATE
+> Task :server:loadKtlintReporters UP-TO-DATE
+> Task :composeApp:runKtlintCheckOverIosMainSourceSet UP-TO-DATE
+> Task :composeApp:generateResourceAccessorsForCommonMain UP-TO-DATE
+> Task :composeApp:runKtlintCheckOverWebMainSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverAppleMainSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverAndroidUnitTestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverAndroidInstrumentedTestDebugSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverIosArm64TestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverIosSimulatorArm64MainSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverIosTestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverIosSimulatorArm64TestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverIosArm64MainSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverAndroidInstrumentedTestSourceSet NO-SOURCE
+> Task :shared:ktlintAndroidInstrumentedTestDebugSourceSetCheck SKIPPED
+> Task :shared:ktlintIosArm64TestSourceSetCheck SKIPPED
+> Task :shared:ktlintAppleMainSourceSetCheck SKIPPED
+> Task :composeApp:generateActualResourceCollectorsForAndroidMain UP-TO-DATE
+> Task :shared:ktlintIosArm64MainSourceSetCheck SKIPPED
+> Task :shared:ktlintAndroidUnitTestSourceSetCheck SKIPPED
+> Task :composeApp:generateActualResourceCollectorsForIosArm64Main UP-TO-DATE
+> Task :shared:ktlintAndroidInstrumentedTestSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverAndroidDebugSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverAppleTestSourceSet NO-SOURCE
+> Task :shared:ktlintIosSimulatorArm64MainSourceSetCheck SKIPPED
+> Task :composeApp:generateActualResourceCollectorsForWasmJsMain UP-TO-DATE
+> Task :shared:ktlintIosSimulatorArm64TestSourceSetCheck SKIPPED
+> Task :shared:ktlintAppleTestSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverAndroidReleaseSourceSet NO-SOURCE
+> Task :shared:ktlintIosTestSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverAndroidUnitTestDebugSourceSet NO-SOURCE
+> Task :composeApp:generateActualResourceCollectorsForIosSimulatorArm64Main UP-TO-DATE
+> Task :composeApp:generateActualResourceCollectorsForJsMain UP-TO-DATE
+> Task :shared:ktlintAndroidDebugSourceSetCheck SKIPPED
+> Task :composeApp:generateActualResourceCollectorsForJvmMain UP-TO-DATE
+> Task :shared:runKtlintCheckOverCommonTestSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverJsTestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverAndroidUnitTestReleaseSourceSet NO-SOURCE
+> Task :server:runKtlintCheckOverTestSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverIosMainSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverJvmTestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverCommonMainSourceSet UP-TO-DATE
+> Task :server:runKtlintCheckOverMainSourceSet UP-TO-DATE
+> Task :server:runKtlintCheckOverKotlinScripts UP-TO-DATE
+> Task :shared:ktlintJvmTestSourceSetCheck SKIPPED
+> Task :shared:ktlintAndroidUnitTestDebugSourceSetCheck SKIPPED
+> Task :shared:ktlintAndroidReleaseSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverNativeTestSourceSet NO-SOURCE
+> Task :shared:ktlintAndroidUnitTestReleaseSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverAndroidMainSourceSet UP-TO-DATE
+> Task :composeApp:runKtlintCheckOverCommonMainSourceSet UP-TO-DATE
+> Task :shared:ktlintNativeTestSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverJsMainSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverNativeMainSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverWasmJsTestSourceSet NO-SOURCE
+> Task :shared:ktlintWasmJsTestSourceSetCheck SKIPPED
+> Task :composeApp:runKtlintCheckOverAndroidMainSourceSet UP-TO-DATE
+> Task :shared:ktlintJsTestSourceSetCheck SKIPPED
+> Task :shared:runKtlintCheckOverWebTestSourceSet NO-SOURCE
+> Task :shared:runKtlintCheckOverWebMainSourceSet NO-SOURCE
+> Task :composeApp:runKtlintCheckOverWasmJsMainSourceSet UP-TO-DATE
+> Task :shared:ktlintWebTestSourceSetCheck SKIPPED
+> Task :shared:ktlintNativeMainSourceSetCheck SKIPPED
+> Task :composeApp:runKtlintCheckOverIosArm64MainSourceSet UP-TO-DATE
+> Task :shared:ktlintWebMainSourceSetCheck SKIPPED
+> Task :composeApp:runKtlintCheckOverJvmMainSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverKotlinScripts UP-TO-DATE
+> Task :shared:runKtlintCheckOverJvmMainSourceSet UP-TO-DATE
+> Task :shared:runKtlintCheckOverWasmJsMainSourceSet UP-TO-DATE
+> Task :composeApp:runKtlintCheckOverJsMainSourceSet UP-TO-DATE
+> Task :composeApp:runKtlintCheckOverIosSimulatorArm64MainSourceSet UP-TO-DATE
+> Task :shared:ktlintKotlinScriptCheck UP-TO-DATE
+
+> Task :composeApp:ktlintWebMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/webMain/kotlin/com/webgrip/kotlin/demo/main.kt:1:1 File name 'main.kt' should conform PascalCase (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/webMain/kotlin/com/webgrip/kotlin/demo/main.kt:1:1 File must end with a newline (\n)
+
+> Task :shared:ktlintJvmMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/jvmMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.jvm.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/jvmMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.jvm.kt:32:26 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/jvmMain/kotlin/com/webgrip/kotlin/demo/Platform.jvm.kt:1:1 File must end with a newline (\n)
+
+> Task :server:ktlintMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:18:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:19:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:20:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:21:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:22:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:23:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:24:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:25:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:47:1 Needless blank line(s)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:67:27 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:111:1 Needless blank line(s)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:112:27 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt:27:21 Newline expected after opening parenthesis
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt:27:35 Parameter should start on a newline
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt:27:51 Newline expected before closing parenthesis
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/DomainEventPublisher.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/LoggingDomainEventPublisher.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/PaymentAuthorizedEvent.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/http/ApiBoundary.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/http/ApiBoundary.kt:26:20 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/InMemoryLedgerRepository.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/LedgerRepository.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt:23:36 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt:23:36 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/InMemoryPaymentRepository.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/InMemoryPaymentRepository.kt:13:90 First line of body expression fits on same line as function signature
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt:12:14 Newline expected after opening parenthesis
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt:12:40 Parameter should start on a newline
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt:12:70 Newline expected before closing parenthesis
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentService.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentService.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ProductionModule.kt:1:1 File must end with a newline (\n)
+
+> Task :composeApp:ktlintJsMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:15:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:16:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:17:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:21:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:22:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:27:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:31:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:32:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:37:1 Unexpected indentation (2) (should be 4)
+
+> Task :composeApp:ktlintWasmJsMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:15:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:16:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:17:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:21:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:22:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:27:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:31:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:32:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/wasmJsMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:37:1 Unexpected indentation (2) (should be 4)
+
+> Task :shared:ktlintJsMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/jsMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.js.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/jsMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.js.kt:17:1 Exceeded max line length (140) (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/jsMain/kotlin/com/webgrip/kotlin/demo/Platform.js.kt:1:1 File must end with a newline (\n)
+
+> Task :composeApp:ktlintIosArm64MainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:15:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:16:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:17:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:21:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:22:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:27:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:31:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:32:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:37:1 Unexpected indentation (2) (should be 4)
+
+> Task :composeApp:ktlintIosSimulatorArm64MainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:15:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:16:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:17:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:21:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:22:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:27:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:31:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:32:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/iosSimulatorArm64MainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:37:1 Unexpected indentation (2) (should be 4)
+
+> Task :shared:ktlintCommonMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/Constants.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/LedgerContracts.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContracts.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContracts.kt:6:15 Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:51:51 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:51:51 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:65:41 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:65:41 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:69:19 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:82:84 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:82:84 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:100:27 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:100:27 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:112:35 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:117:65 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt:117:65 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/Validation.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/Validation.kt:3:27 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/Validation.kt:10:26 Newline expected after opening parenthesis
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/Validation.kt:10:41 Parameter should start on a newline
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/Validation.kt:10:58 Newline expected before closing parenthesis
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/Greeting.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/Platform.kt:1:1 File must end with a newline (\n)
+
+> Task :shared:ktlintCommonTestSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/LedgerContractsTest.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/LedgerContractsTest.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContractsTest.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContractsTest.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContractsTest.kt:33:21 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContractsTest.kt:44:21 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:11:50 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:11:50 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:42:74 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:42:74 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:63:22 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:82:62 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:82:62 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt:106:22 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/SharedCommonTest.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/SharedCommonTest.kt:7:1 Class body should not start with blank line
+
+> Task :server:ktlintKotlinScriptCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/server/build.gradle.kts:1:1 File must end with a newline (\n)
+
+> Task :shared:ktlintWasmJsMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/wasmJsMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.wasmJs.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/wasmJsMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.wasmJs.kt:17:1 Exceeded max line length (140) (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/wasmJsMain/kotlin/com/webgrip/kotlin/demo/Platform.wasmJs.kt:1:1 File must end with a newline (\n)
+
+> Task :composeApp:ktlintKotlinScriptCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build.gradle.kts:22:28 Missing trailing comma before ")"
+
+> Task :shared:ktlintIosMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/iosMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.ios.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/iosMain/kotlin/com/webgrip/kotlin/demo/Platform.ios.kt:1:1 File must end with a newline (\n)
+
+> Task :composeApp:ktlintCommonTestSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonTest/kotlin/com/webgrip/kotlin/demo/ComposeAppCommonTest.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonTest/kotlin/com/webgrip/kotlin/demo/ComposeAppCommonTest.kt:7:1 Class body should not start with blank line
+
+> Task :composeApp:ktlintAndroidMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/androidMain/kotlin/com/webgrip/kotlin/demo/MainActivity.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/androidMain/kotlin/com/webgrip/kotlin/demo/MainActivity.kt:23:5 Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:15:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:16:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:17:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:21:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:22:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:27:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:31:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:32:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/androidMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:37:1 Unexpected indentation (2) (should be 4)
+
+> Task :composeApp:ktlintJvmMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/jvmMain/kotlin/com/webgrip/kotlin/demo/main.kt:1:1 File name 'main.kt' should conform PascalCase (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/jvmMain/kotlin/com/webgrip/kotlin/demo/main.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/jvmMain/kotlin/com/webgrip/kotlin/demo/main.kt:6:14 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/jvmMain/kotlin/com/webgrip/kotlin/demo/main.kt:6:14 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:15:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:16:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:17:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:21:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:22:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:27:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:31:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:32:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/jvmMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ActualResourceCollectors.kt:37:1 Unexpected indentation (2) (should be 4)
+
+> Task :composeApp:ktlintCommonMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:7:1 Duplicate 'import androidx.compose.foundation.layout.Row' found
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:7:1 Unused import
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:23:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:32:5 Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt:40:28 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/FintechWorkbenchStore.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/FintechWorkbenchStore.kt:97:22 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/FintechWorkbenchStore.kt:169:32 First line of body expression fits on same line as function signature
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:3:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:4:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:7:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:9:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:18:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:19:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:20:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:21:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:22:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:23:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:24:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:25:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:1 Exceeded max line length (140) (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:32 Parameter should start on a newline
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:44 Missing newline before ")"
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:59 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:77 Argument should be on a separate line (unless all arguments can fit a single line)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:26:146 Missing newline before ")"
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:28:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:29:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:30:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:31:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:32:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:33:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:34:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:35:1 Unexpected indentation (3) (should be 5)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:36:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:38:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:38:17 Class or object name should start with an uppercase letter and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:40:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:40:17 Class or object name should start with an uppercase letter and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:42:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:42:17 Class or object name should start with an uppercase letter and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:44:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:44:17 Class or object name should start with an uppercase letter and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:46:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonResClass/kotlin_demo/composeapp/generated/resources/Res.kt:46:17 Class or object name should start with an uppercase letter and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:3:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:5:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:17:1 Unexpected indentation (6) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:17:24 Missing newline after "("
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:17:57 Missing newline after ","
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:17:58 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:19:1 Unexpected indentation (6) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:19:7 Missing newline before ")"
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:20:1 Unexpected indentation (4) (should be 0)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:23:14 Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceAccessors/kotlin_demo/composeapp/generated/resources/Drawable0.commonMain.kt:24:1 Unexpected indentation (2) (should be 4)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ExpectResourceCollectors.kt:1:9 Package name must not contain underscore (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/build/generated/compose/resourceGenerator/kotlin/commonMainResourceCollectors/kotlin_demo/composeapp/generated/resources/ExpectResourceCollectors.kt:3:1 Imports must be ordered in lexicographic order without any empty lines in-between with "java", "javax", "kotlin" and aliases in the end
+
+> Task :composeApp:ktlintIosMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/iosMain/kotlin/com/webgrip/kotlin/demo/MainViewController.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/composeApp/src/iosMain/kotlin/com/webgrip/kotlin/demo/MainViewController.kt:5:5 Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)
+
+> Task :shared:ktlintAndroidMainSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/androidMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.android.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/androidMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.android.kt:32:26 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/shared/src/androidMain/kotlin/com/webgrip/kotlin/demo/Platform.android.kt:1:1 File must end with a newline (\n)
+
+> Task :server:ktlintTestSourceSetCheck FAILED
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:1:1 File must end with a newline (\n)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:3:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:4:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:5:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:6:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:7:1 Wildcard import (cannot be auto-corrected)
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:21:45 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:21:45 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:34:52 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:34:52 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:39:24 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:51:49 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:51:49 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:62:22 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:73:46 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:73:46 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:78:23 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:92:65 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:92:65 Newline expected before expression body
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:97:24 A multiline expression should start on a new line
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/payments/PaymentServiceTest.kt:1:1 File must end with a newline (\n)
+
+> Task :server:detekt FAILED
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:16:18: Function findById is nested too deeply. [NestedBlockDepth]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:36:18: Function findByIdempotencyKey is nested too deeply. [NestedBlockDepth]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:33:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:22:41: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:23:45: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:24:41: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:25:41: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt:26:44: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/InMemoryLedgerRepository.kt:13:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/InMemoryLedgerRepository.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/LedgerRepository.kt:7:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/LedgerRepository.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt:28:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:115:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:18:1: io.ktor.server.application.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:19:1: io.ktor.server.engine.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:20:1: io.ktor.server.netty.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:21:1: io.ktor.server.plugins.contentnegotiation.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:22:1: io.ktor.server.request.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:23:1: io.ktor.server.response.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:24:1: io.ktor.server.routing.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt:25:1: io.ktor.serialization.kotlinx.json.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt:59:84: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt:39:1: Line detected, which is longer than the defined maximum line length in the code style. [MaxLineLength]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/http/ApiBoundary.kt:46:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/http/ApiBoundary.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ProductionModule.kt:25:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/ProductionModule.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/LoggingDomainEventPublisher.kt:11:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/LoggingDomainEventPublisher.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/PaymentAuthorizedEvent.kt:8:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/PaymentAuthorizedEvent.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/DomainEventPublisher.kt:5:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/events/DomainEventPublisher.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/InMemoryPaymentRepository.kt:24:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/InMemoryPaymentRepository.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:95:6: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:70:37: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:71:41: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:72:37: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:73:37: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:74:37: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:75:40: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt:76:40: This expression contains a magic number. Consider defining it to a well named constant. [MagicNumber]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt:13:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentService.kt:80:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentService.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/payments/PaymentServiceTest.kt:74:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/payments/PaymentServiceTest.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:105:2: The file /home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt is not ending with a new line. [NewLineAtEndOfFile]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:3:1: io.ktor.client.request.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:4:1: io.ktor.client.statement.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:5:1: io.ktor.http.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:6:1: io.ktor.server.testing.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+/home/ryan/IdeaProjects/kotlin-demo/server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt:7:1: kotlin.test.* is a wildcard import. Replace it with fully qualified imports. [WildcardImport]
+
+
+> Task :shared:cyclonedxDirectBom UP-TO-DATE
+> Task :composeApp:cyclonedxDirectBom UP-TO-DATE
+
+FAILURE: Build completed with 22 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintWasmJsMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintWasmJsMainSourceSetCheck/ktlintWasmJsMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':server:ktlintKotlinScriptCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/server/build/reports/ktlint/ktlintKotlinScriptCheck/ktlintKotlinScriptCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+3: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintIosArm64MainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintIosArm64MainSourceSetCheck/ktlintIosArm64MainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+4: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintWebMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintWebMainSourceSetCheck/ktlintWebMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+5: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintJsMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintJsMainSourceSetCheck/ktlintJsMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+6: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintCommonTestSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintCommonTestSourceSetCheck/ktlintCommonTestSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+7: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':server:ktlintMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/server/build/reports/ktlint/ktlintMainSourceSetCheck/ktlintMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+8: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintCommonMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintCommonMainSourceSetCheck/ktlintCommonMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+9: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintJsMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintJsMainSourceSetCheck/ktlintJsMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+10: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintIosSimulatorArm64MainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintIosSimulatorArm64MainSourceSetCheck/ktlintIosSimulatorArm64MainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+11: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintJvmMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintJvmMainSourceSetCheck/ktlintJvmMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+12: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintWasmJsMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintWasmJsMainSourceSetCheck/ktlintWasmJsMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+13: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintKotlinScriptCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintKotlinScriptCheck/ktlintKotlinScriptCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+14: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintIosMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintIosMainSourceSetCheck/ktlintIosMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+15: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintAndroidMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintAndroidMainSourceSetCheck/ktlintAndroidMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+16: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintCommonTestSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintCommonTestSourceSetCheck/ktlintCommonTestSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+17: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintJvmMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintJvmMainSourceSetCheck/ktlintJvmMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+18: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintCommonMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintCommonMainSourceSetCheck/ktlintCommonMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+19: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':shared:ktlintAndroidMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/shared/build/reports/ktlint/ktlintAndroidMainSourceSetCheck/ktlintAndroidMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+20: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':composeApp:ktlintIosMainSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/composeApp/build/reports/ktlint/ktlintIosMainSourceSetCheck/ktlintIosMainSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+21: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':server:ktlintTestSourceSetCheck'.
+> A failure occurred while executing org.jlleitschuh.gradle.ktlint.worker.ConsoleReportWorkAction
+   > KtLint found code style violations. Please see the following reports:
+     - /home/ryan/IdeaProjects/kotlin-demo/server/build/reports/ktlint/ktlintTestSourceSetCheck/ktlintTestSourceSetCheck.txt
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+22: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':server:detekt'.
+> Analysis failed with 45 weighted issues.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 3s
+65 actionable tasks: 22 executed, 43 up-to-date
+Configuration cache entry reused.
