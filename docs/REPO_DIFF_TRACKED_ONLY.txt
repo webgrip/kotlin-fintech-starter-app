@@ -1,18 +1,98 @@
 1) Total tracked count in each repo
-Current (kotlin-demo): 0
+Current (kotlin-demo): 103
 Baseline (kotlin-fintech-starter-app): 88
 
 2) Files only in current
+composeApp/src/androidMain/kotlin/com/webgrip/kotlin/demo/MainActivity.kt
+composeApp/src/androidMain/res/drawable/ic_launcher_background.xml
+composeApp/src/androidMain/res/drawable-v24/ic_launcher_foreground.xml
+composeApp/src/androidMain/res/mipmap-anydpi-v26/ic_launcher_round.xml
+composeApp/src/androidMain/res/mipmap-anydpi-v26/ic_launcher.xml
+composeApp/src/androidMain/res/mipmap-hdpi/ic_launcher.png
+composeApp/src/androidMain/res/mipmap-hdpi/ic_launcher_round.png
+composeApp/src/androidMain/res/mipmap-mdpi/ic_launcher.png
+composeApp/src/androidMain/res/mipmap-mdpi/ic_launcher_round.png
+composeApp/src/androidMain/res/mipmap-xhdpi/ic_launcher.png
+composeApp/src/androidMain/res/mipmap-xhdpi/ic_launcher_round.png
+composeApp/src/androidMain/res/mipmap-xxhdpi/ic_launcher.png
+composeApp/src/androidMain/res/mipmap-xxhdpi/ic_launcher_round.png
+composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.png
+composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher_round.png
+composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/App.kt
+composeApp/src/commonMain/kotlin/com/webgrip/kotlin/demo/FintechWorkbenchStore.kt
+composeApp/src/commonTest/kotlin/com/webgrip/kotlin/demo/ComposeAppCommonTest.kt
+composeApp/src/iosMain/kotlin/com/webgrip/kotlin/demo/MainViewController.kt
+composeApp/src/jvmMain/kotlin/com/webgrip/kotlin/demo/Main.kt
+composeApp/src/webMain/kotlin/com/webgrip/kotlin/demo/Main.kt
+composeApp/src/webMain/resources/index.html
+composeApp/src/webMain/resources/styles.css
+docs/IMPLEMENTATION_BACKLOG.md
+docs/KOTLIN_30_60_90_ROADMAP.md
+docs/NEXT_15_STEPS.md
+docs/PORTING_BLUEPRINT.md
+docs/REPO_DIFF_FULL.txt
+docs/REPO_DIFF_TRACKED_ONLY.txt
+iosApp/Configuration/Config.xcconfig
+iosApp/iosApp/Assets.xcassets/AccentColor.colorset/Contents.json
+iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png
+iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Contents.json
+iosApp/iosApp/Assets.xcassets/Contents.json
+iosApp/iosApp/ContentView.swift
+iosApp/iosApp/Info.plist
+iosApp/iosApp/iOSApp.swift
+iosApp/iosApp/Preview Content/Preview Assets.xcassets/Contents.json
+iosApp/iosApp.xcodeproj/project.pbxproj
+iosApp/iosApp.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+output.log
+server/build.gradle.kts
+server/src/main/kotlin/com/webgrip/kotlin/demo/Application.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/config/DatabaseFactory.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/events/DomainEventPublisher.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/events/LoggingDomainEventPublisher.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/events/PaymentAuthorizedEvent.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/http/ApiBoundary.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/InMemoryLedgerRepository.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/JdbcLedgerRepository.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/ledger/LedgerRepository.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/observability/RequestObservability.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/payments/InMemoryPaymentRepository.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/payments/JdbcPaymentRepository.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentRepository.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/payments/PaymentService.kt
+server/src/main/kotlin/com/webgrip/kotlin/demo/ProductionModule.kt
+server/src/main/resources/db/migration/V1__create_payments_and_ledger.sql
+server/src/main/resources/logback.xml
+server/src/test/kotlin/com/webgrip/kotlin/demo/ApplicationTest.kt
+server/src/test/kotlin/com/webgrip/kotlin/demo/payments/PaymentServiceTest.kt
+server/src/test/kotlin/com/webgrip/kotlin/demo/persistence/JdbcRepositoriesIntegrationTest.kt
+server/src/test/kotlin/com/webgrip/kotlin/demo/persistence/PostgresIntegrationDatabase.kt
+shared/build.gradle.kts
+shared/src/androidMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.android.kt
+shared/src/androidMain/kotlin/com/webgrip/kotlin/demo/Platform.android.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/Constants.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/LedgerContracts.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContracts.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/fintech/Validation.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/Greeting.kt
+shared/src/commonMain/kotlin/com/webgrip/kotlin/demo/Platform.kt
+shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/LedgerContractsTest.kt
+shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentContractsTest.kt
+shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiCoreTest.kt
+shared/src/commonTest/kotlin/com/webgrip/kotlin/demo/SharedCommonTest.kt
+shared/src/iosMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.ios.kt
+shared/src/iosMain/kotlin/com/webgrip/kotlin/demo/Platform.ios.kt
+shared/src/jsMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.js.kt
+shared/src/jsMain/kotlin/com/webgrip/kotlin/demo/Platform.js.kt
+shared/src/jvmMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.jvm.kt
+shared/src/jvmMain/kotlin/com/webgrip/kotlin/demo/Platform.jvm.kt
+shared/src/wasmJsMain/kotlin/com/webgrip/kotlin/demo/fintech/PaymentsApiClient.wasmJs.kt
+shared/src/wasmJsMain/kotlin/com/webgrip/kotlin/demo/Platform.wasmJs.kt
 
 3) Files only in baseline
-build.gradle.kts
-composeApp/build.gradle.kts
-composeApp/src/androidMain/AndroidManifest.xml
 composeApp/src/androidMain/kotlin/com/ryangr0/fintechstarter/client/MainActivity.kt
 composeApp/src/androidMain/kotlin/com/ryangr0/fintechstarter/client/platform/AndroidPlatform.kt
-composeApp/src/androidMain/res/values/strings.xml
 composeApp/src/androidMain/res/values/themes.xml
-composeApp/src/commonMain/composeResources/drawable/compose-multiplatform.xml
 composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/api/Models.kt
 composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/api/PaymentsApiClient.kt
 composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/platform/PlatformDefaults.kt
@@ -21,7 +101,6 @@ composeApp/src/commonMain/kotlin/com/ryangr0/fintechstarter/client/ui/ClientAppV
 composeApp/src/commonTest/kotlin/com/ryangr0/fintechstarter/client/api/PaymentsApiClientTest.kt
 composeApp/src/desktopMain/kotlin/com/ryangr0/fintechstarter/client/Main.kt
 composeApp/src/desktopMain/kotlin/com/ryangr0/fintechstarter/client/platform/DesktopPlatform.kt
-compose.yaml
 config/detekt/detekt.yml
 deploy/helm/kotlin-fintech-starter/Chart.yaml
 deploy/helm/kotlin-fintech-starter/templates/deployment.yaml
@@ -29,7 +108,6 @@ deploy/helm/kotlin-fintech-starter/templates/_helpers.tpl
 deploy/helm/kotlin-fintech-starter/templates/secret.yaml
 deploy/helm/kotlin-fintech-starter/templates/service.yaml
 deploy/helm/kotlin-fintech-starter/values.yaml
-Dockerfile
 docs/adr/0001-use-kotlin-jvm-and-spring-boot.md
 docs/adr/0002-use-explicit-sql-first.md
 docs/adr/0003-require-idempotency-for-payment-writes.md
@@ -46,22 +124,11 @@ docs/SECURITY.md
 .editorconfig
 .github/dependabot.yml
 .github/pull_request_template.md
-.github/workflows/ci.yml
-.github/workflows/container.yml
-.gitignore
-gradle/libs.versions.toml
-gradle.properties
-gradlew
-gradlew.bat
-gradle/wrapper/gradle-wrapper.jar
-gradle/wrapper/gradle-wrapper.properties
 local.properties.example
 Makefile
 observability/otel-collector-config.yml
 observability/prometheus/prometheus.yml
-README.md
 renovate.json
-settings.gradle.kts
 src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/ApiExceptionHandler.kt
 src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/dto/CreatePaymentRequest.kt
 src/main/kotlin/com/ryangr0/fintechstarter/adapter/inbound/http/dto/ErrorResponse.kt
@@ -95,8 +162,22 @@ src/test/kotlin/com/ryangr0/fintechstarter/application/service/AuthorizePaymentH
 src/test/kotlin/com/ryangr0/fintechstarter/domain/model/MoneyTest.kt
 
 4) Files in both with different contents
+build.gradle.kts
+composeApp/build.gradle.kts
+composeApp/src/androidMain/AndroidManifest.xml
+composeApp/src/androidMain/res/values/strings.xml
+compose.yaml
+Dockerfile
+.github/workflows/ci.yml
+.github/workflows/container.yml
+.gitignore
+gradle/libs.versions.toml
+gradle.properties
+gradle/wrapper/gradle-wrapper.properties
+README.md
+settings.gradle.kts
 
 Summary Counts:
-Only in Current: 0
-Only in Baseline: 88
-Common but Different: 0
+Only in Current: 85
+Only in Baseline: 70
+Common but Different: 14

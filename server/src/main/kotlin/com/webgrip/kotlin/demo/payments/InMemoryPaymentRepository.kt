@@ -10,7 +10,8 @@ class InMemoryPaymentRepository : PaymentRepository {
 
     override fun findById(id: PaymentId): PaymentResponse? = paymentsById[id]
 
-    override fun findByIdempotencyKey(idempotencyKey: IdempotencyKey): PaymentResponse? = paymentsByIdempotencyKey[idempotencyKey]
+    override fun findByIdempotencyKey(idempotencyKey: IdempotencyKey): PaymentResponse? =
+        paymentsByIdempotencyKey[idempotencyKey]
 
     override fun save(
         payment: PaymentResponse,

@@ -16,6 +16,6 @@ actual class PaymentsApiClient actual constructor(
         ApiCallResult.Failure(
             message =
                 "Payments API client is not implemented for the JS web target yet. " +
-                    "Use the desktop or Android target against $baseUrl for now.",
+                        "Use the desktop or Android target against $baseUrl for now.",
         )
 }

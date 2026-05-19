@@ -47,11 +47,19 @@ private class JavaNetPaymentsHttpEngine(
 }
 
 private inline fun <T> HttpURLConnection.useResponse(block: (RawApiResponse) -> T): T {
+    val isSuccess = responseCode in 200..299
+    val responseBody =
+        (if (isSuccess) inputStream else errorStream)
+            ?.bufferedReader()
+            ?.use { it.readText() }
+            .orEmpty()
     val response =
         RawApiResponse(
             statusCode = responseCode,
-            body = (if (responseCode in 200..299) inputStream else errorStream)?.bufferedReader()?.use { it.readText() }.orEmpty(),
-            headers = headerFields.filterKeys { it != null }.mapKeys { it.key.orEmpty().lowercase() },
+            body = responseBody,
+            headers =
+                headerFields.filterKeys { it != null }
+                    .mapKeys { it.key.orEmpty().lowercase() },
         )
 
     return try {

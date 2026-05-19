@@ -25,12 +25,52 @@ The original 15-step execution sequence for turning this repo into a credible Ko
 - `./gradlew clean qualityCheck --no-daemon`
 - `./gradlew :shared:jvmTest :server:test :composeApp:compileKotlinJvm --no-daemon`
 
-## Follow-on work after the first 15
+## Follow-on work: Integration with Baseline Best Practices
 
-1. Extend the Compose workbench with payment list, search, and detail views.
-2. Surface correlation IDs inside the client UI in addition to server headers and logs.
-3. Harden the security baseline with dependency automation, docs, and auth-ready environment shaping.
-4. Revisit aggregate lint coverage for `composeApp` once Compose-generated resource sources stop polluting ktlint results.
+The repo now implements a complete KMP fintech starter. The next priority is to merge the best practices and operational maturity from `kotlin-fintech-starter-app` (baseline) without compromising the current modular architecture.
+
+See `docs/BEST_OF_BOTH_INTEGRATION_PLAN.md` for the elaborated 6-phase roadmap covering:
+
+**Phase 1: Operations & Documentation**
+
+- Adopt baseline's security runbook, architecture docs, ADRs
+- Add dependabot/renovate for dependency automation
+- Create OpenAPI documentation
+
+**Phase 2: Deployment & Infrastructure**
+
+- Add Helm chart for production-ready Kubernetes deployments
+- Enhance Dockerfile with health checks and metadata
+- Add observability infrastructure config (Prometheus, OpenTelemetry scaffolding)
+
+**Phase 3: Client Feature Parity**
+
+- Refactor workbench into responsive tabbed layout (desktop vs mobile)
+- Add payment search/list view with pagination
+- Add payment detail view with linked ledger entries
+- Surface correlation IDs in the client
+
+**Phase 4: Quality & Security Hardening**
+
+- Adopt baseline's detekt configuration
+- Add secret scanning to CI
+- Verify SBOM and dependency scanning
+
+**Phase 5: Integration & Validation**
+
+- Full local stack with Makefile targets
+- Helm deployment to local k8s
+- Smoke tests and regression validation
+- Documentation completeness review
+
+**Phase 6: Stretch Goals**
+
+- GraphQL/gRPC experimentation
+- Event streaming integration
+- API versioning strategy
+- Advanced metrics (histograms, request sizes)
+
+Estimated scope: 12 weeks at half-time, or 6 weeks at full focus.
 
 ## Sequencing rule
 

@@ -2,6 +2,8 @@
 
 This repository is now a Kotlin Multiplatform fintech starter rather than the stock template. It keeps the backend contract shared across platforms, exposes a small Ktor payment API, and ships a Compose workbench that can exercise the API from desktop, Android, and web targets.
 
+> **Phase 1 Complete:** Operations & Documentation foundation is now in place. See [BEST_OF_BOTH_INTEGRATION_PLAN.md](docs/BEST_OF_BOTH_INTEGRATION_PLAN.md) for the 6-phase roadmap combining baseline maturity (security, deployment, runbook) with current KMP/Ktor strengths.
+
 ## Modules
 
 - `shared`: payment and ledger contracts, validation helpers, and a multiplatform payments API client.
@@ -85,13 +87,48 @@ Focused regression command:
 ./gradlew :shared:jvmTest :server:test :composeApp:compileKotlinJvm --no-daemon
 ```
 
+Convenience Makefile targets:
+
+```bash
+make help              # List all Makefile targets
+make clean            # Clean build artifacts
+make build            # Build all modules (no tests)
+make test             # Run all tests (unit + integration)
+make lint             # Run ktlint and detekt checks
+make format           # Auto-format Kotlin code
+make validate         # Full validation (clean build, lint, tests, coverage, SBOM)
+make up               # Start Docker Compose stack (Postgres + app)
+make down             # Stop Docker Compose stack
+make logs             # Follow app logs
+make server-run       # Run Ktor server locally
+make ui-run           # Run Compose workbench (Desktop)
+```
+
 `server:test` now includes Testcontainers-backed JDBC repository integration tests, so Docker must be available when that task runs.
 
 `qualityCheck` currently runs ktlint on the handwritten `shared` and `server` modules, plus detekt, coverage, and SBOM generation across the repo. This keeps the aggregate gate stable while Compose-generated resource files still produce noisy ktlint failures.
 
 ## Repo docs
 
-- `docs/PORTING_BLUEPRINT.md`: mapping from the original fintech app into this repo
-- `docs/IMPLEMENTATION_BACKLOG.md`: delivered scope and remaining gaps
-- `docs/KOTLIN_30_60_90_ROADMAP.md`: platform roadmap
-- `docs/NEXT_15_STEPS.md`: completed baseline sequence plus follow-on work
+- **Planning & Roadmap**
+  - `docs/BEST_OF_BOTH_INTEGRATION_PLAN.md`: 6-phase roadmap combining baseline strengths (security, deployment, ADRs, runbook) with current KMP/Ktor architecture
+  - `docs/KOTLIN_30_60_90_ROADMAP.md`: platform roadmap (30-day service baseline, 31-60 persistence/CI/observability, 61-90 platform standardization)
+  - `docs/NEXT_15_STEPS.md`: tactical execution sequence and follow-on work phases
+  - `docs/IMPLEMENTATION_BACKLOG.md`: delivered scope and remaining gaps
+
+- **Architecture & Standards**
+  - `docs/ARCHITECTURE.md`: module structure, data flow, persistence layer, observability, error handling, deployment options
+  - `docs/adr/`: Architectural Decision Records
+    - `0001-use-ktor-instead-of-spring-boot.md`: Why Ktor over Spring Boot
+    - `0002-use-explicit-jdbc.md`: Why explicit JDBC over ORM
+    - `0003-contract-first-shared-types.md`: Why contract-first KMP architecture
+    - `0004-compose-multiplatform.md`: Why Compose for all UI targets
+    - `0005-testcontainers.md`: Why Testcontainers for integration tests
+  - `docs/ENGINEERING-STANDARDS.md`: code style, testing, API design, dependency management, security, performance practices
+
+- **Operations & Security**
+  - `docs/SECURITY.md`: security baseline, controls, Kotlin/JVM notes, dependency management, compliance
+  - `docs/RUNBOOK.md`: health checks, common issues (database, duplicates, latency, state inconsistency), local development workflow, performance tuning, escalation
+
+- **Historical**
+  - `docs/PORTING_BLUEPRINT.md`: mapping from the original fintech app into this repo

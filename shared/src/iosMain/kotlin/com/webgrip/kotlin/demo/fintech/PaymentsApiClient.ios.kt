@@ -14,6 +14,8 @@ actual class PaymentsApiClient actual constructor(
 
     private fun <T> unsupported(): ApiCallResult<T> =
         ApiCallResult.Failure(
-            message = "Payments API client is not implemented for iOS yet. Use the desktop or Android target against $baseUrl for now.",
+            message =
+                "Payments API client is not implemented for iOS yet. " +
+                        "Use the desktop or Android target against $baseUrl for now.",
         )
 }

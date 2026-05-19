@@ -1,0 +1,35 @@
+{
+    "extends": [
+        "config:base",
+        ":semanticCommitsDisabled"
+    ],
+    "schedule": {
+        "interval": "weekly",
+        "time": "03:00",
+        "timeZone": "UTC"
+    },
+    "reviewers": [
+        "ryan"
+    ],
+    "assignees": [
+        "ryan"
+    ],
+    "labels": [
+        "dependencies"
+    ],
+    "majorVersionConstraint": "auto",
+    "rangeStrategy": "auto",
+    "separateMajorMinor": true,
+    "separateMinorPatch": false,
+    "automerge": false,
+    "dependencyDashboard": true,
+    "gradle": {
+        "enabled": true
+    },
+    "docker": {
+        "enabled": true
+    },
+    "github-actions": {
+        "enabled": true
+    }
+}
